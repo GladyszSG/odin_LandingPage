@@ -6,7 +6,7 @@ body {
 .header {
     display: flex;
     justify-content: center;
-    padding: 0;
+    padding: 12px 0;
     background-color: #1F2937;
     align-items: center;
 }
@@ -35,6 +35,7 @@ li {
     display: flex;
     justify-content: center;
     background-color: #1F2937;
+    padding-bottom: 75px;
 }
 
 .hero_text,
@@ -45,11 +46,14 @@ li {
 h1 {
     font-size: 48px;
     color: #F9FAF8;
+    margin-bottom: 0px;
 }
 
 .hero_secondary {
     font-size: 18px;
     color: #E5E7EB;
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
 .placeholder {
@@ -61,13 +65,15 @@ h1 {
 .img_placeholder {
     display: flex;
     background-color: gray;
-    padding: 30px;
+    padding: 75px 200px;
 }
 
 .third_part {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
 
 h2 {
@@ -120,4 +126,67 @@ h2 {
     width: 800px;
     margin: 0 auto;
     justify-content: flex-end;
+}
+
+.fifth_part {
+    display: flex;
+    background-color: #3882F6;
+    margin: 100px 300px;
+    border-radius: 10px;
+}
+
+.footer {
+    display: flex;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    margin: 0;
+    justify-content: center;
+}
+
+#last_button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-color: #F9FAF8;
+    border-style: solid;
+    padding: 8px 32px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.first_hall {
+    display: flex;
+    flex-direction: column;
+    color: #F9FAF8;
+    flex-grow: 3;
+    padding-left: 100px;
+}
+
+.second_hall {
+    display: flex;
+    flex-grow: 2;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.cta {
+    display: flex;
+    margin-bottom: 0;
+    margin-top: 50px;
+}
+
+.cta_subtext {
+    display: flex;
+    margin-top: 0;
+    margin-bottom: 50px;
+    color: #E5E7EB;
+}
+
+#first_button {
+    display: flex;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 5px;
+    border: none;
+    padding: 4px 14px;
+    font-weight: bold;
 }
