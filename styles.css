@@ -63,3 +63,36 @@ h1 {
     background-color: gray;
     padding: 30px;
 }
+
+.third_part {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 150px;
+    text-align: center;
+}
+
+.border {
+    display: flex;
+    padding: 60px 20px;
+    border: 2px solid lightblue;
+    margin: 12px;
+    border-radius: 15%;
+}
